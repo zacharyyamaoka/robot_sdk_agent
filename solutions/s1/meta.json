@@ -42,11 +42,41 @@
   "evidence": {
     "runs": [
       "https://github.com/zacharyyamaoka/robot_sdk/actions/runs/46568504629",
-      "https://github.com/zacharyyamaoka/robot_sdk/actions/runs/46568757398"
+      "https://github.com/zacharyyamaoka/robot_sdk/actions/runs/46568757398",
+      "https://github.com/zacharyyamaoka/robot_sdk/actions/runs/46572239964",
+      "https://github.com/zacharyyamaoka/robot_sdk/actions/runs/46573722403",
+      "https://github.com/zacharyyamaoka/robot_sdk/actions/runs/46578101660"
     ],
     "notes": {
       "46568504629": "push run of bbab98a: green with lint exit 1 (11 members fail lint: a warning annotation now), published freshness.json (23 current, 0 stale, 4 can't refresh)",
-      "46568757398": "detector, workflow_dispatch: 27 members checked in ~2 s, nothing moved, heartbeat not due"
+      "46568757398": "detector, workflow_dispatch: 27 members checked in ~2 s, nothing moved, heartbeat not due",
+      "46572239964": "the first detector loop (workflow_dispatch 03:57:18): its first check found robot_dashboards and data_recorder moved and dispatched a refresh; ran 48 min 48 s, re-enabled both schedules (keepalive ok), dispatched 5 refreshes, each for a real move (robot_sdk_agent, robot_msgs, robot_msg_viz, robot_dashboards x3, data_recorder), then dispatched its successor",
+      "46573722403": "refresh dispatched by the loop 1 min 33 s after robot_sdk_agent's push 6cf5ddb (04:08:08)",
+      "46578101660": "the second loop, dispatched by the first at 04:46:03: the chain holds. In the same 50 min the */30 cron never fired."
+    },
+    "latency": {
+      "measured": "2026-12-01, a push to robot_sdk_agent (a listed public member), polling https://robotsdk.dev/data/graph.json and the github.io copy every 20 s until sources.robot_sdk_agent was the new commit",
+      "s1_clean": {
+        "push": "2026-12-01T04:08:08Z",
+        "commit": "6cf5ddb",
+        "refresh_dispatched": "2026-12-01T04:09:41Z",
+        "github_io": "2026-12-01T04:11:55Z",
+        "robotsdk_dev": "2026-12-01T04:11:55Z",
+        "minutes": 3.8
+      },
+      "s1_overlapping": {
+        "push": "2026-12-01T03:57:37Z",
+        "commit": "51630d0",
+        "robotsdk_dev": "2026-12-01T03:59:41Z",
+        "minutes": 2.1,
+        "note": "a refresh the loop had dispatched 6 s earlier for other members cloned after the push: luck, not the detector"
+      },
+      "s0_cron_only": {
+        "push": "2026-12-01T03:29:07Z",
+        "commit": "2fa6402",
+        "robotsdk_dev": "not reflected after 26 min (watch stopped at 03:55; the */10 cron never fired and the hourly 17 * * * * had not fired since 02:32)",
+        "schedule_history": "refresh-directory's schedule ran 15 times between 2026-11-25T23:41Z and 2026-12-01T02:32Z (gaps 5-15 h)"
+      }
     }
   }
 }
