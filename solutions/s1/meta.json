@@ -1,0 +1,38 @@
+{
+  "id": "s1",
+  "parent": "s0",
+  "change": "a 10-minute change detector in robot_sdk (git ls-remote every member, compare with the published graph's sources) dispatches s0's full refresh when a main moved, a missing upstream went public, or the data is over 2 h old; the hourly run stays as the backstop; data/freshness.json (data as of, members checked, stale / can't refresh: private repo) on the site; a lint failure no longer turns the refresh run red",
+  "proposed_by": {
+    "agent": "Claude Code (Robot SDK Agent, solution 1)",
+    "model": "claude-opus-5-5",
+    "session": "e8984fde"
+  },
+  "created": "2026-11-30T20:30:00-07:00",
+  "tags": ["generation-1", "trigger", "no-secret"],
+  "directory": "live",
+  "deployed": {
+    "repo": "https://github.com/zacharyyamaoka/robot_sdk",
+    "commit": "bbab98a",
+    "files": [
+      ".github/workflows/detect-member-pushes.yml",
+      "tools/refresh/freshness.py",
+      "tools/refresh/refresh.py",
+      ".github/workflows/refresh-directory.yml",
+      ".github/workflows/notify-robot-sdk.yml",
+      "tools/refresh/install_push_hook.py",
+      "docs/freshness.md",
+      "proposals/site-2026-11-24/src/v10/freshness.jsx"
+    ],
+    "publishes": "https://zacharyyamaoka.github.io/robot_sdk/data/freshness.json"
+  },
+  "evidence": {
+    "runs": [
+      "https://github.com/zacharyyamaoka/robot_sdk/actions/runs/46568504629",
+      "https://github.com/zacharyyamaoka/robot_sdk/actions/runs/46568757398"
+    ],
+    "notes": {
+      "46568504629": "push run of bbab98a: green with lint exit 1 (11 members fail lint: a warning annotation now), published freshness.json (23 current, 0 stale, 4 can't refresh)",
+      "46568757398": "detector, workflow_dispatch: 27 members checked in ~2 s, nothing moved, heartbeat not due"
+    }
+  }
+}

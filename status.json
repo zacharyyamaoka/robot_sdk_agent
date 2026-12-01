@@ -5,18 +5,18 @@
   "remit": "keep robot-sdk a true, current directory of the robot-* packages, inside the gates (ruler v2, OBJECTIVES.md)",
   "kpi": {
     "name": "max_stale_hours (worst listed repo: hours since the first push the live graph missed)",
-    "value": 0.0,
+    "value": 0.06833333333333333,
     "unit": "h",
     "direction": "down",
     "target": 24,
-    "level": "5 of 10 gates",
+    "level": "3 of 10 gates",
     "level_name": "ruler v2 \u00b7 live directory",
     "next_gate": "ci_green",
     "on_track": true
   },
   "counter_kpi": {
     "name": "gates failed by the best solution",
-    "value": 5,
+    "value": 7,
     "unit": "gates",
     "owner": "Robot SDK Agent"
   },
@@ -37,5 +37,5 @@
     "wandb": null,
     "vault": null
   },
-  "updated_t": 1795581936.5558994
+  "updated_t": 1796095477.9422145
 }
