@@ -1,0 +1,528 @@
+{
+ "schema": "robot-sdk-agent-scorecard/1",
+ "ruler": "v2",
+ "collected": "2026-12-01T04:01:55+00:00",
+ "directory": "live",
+ "objective": {
+  "name": "max_stale_hours",
+  "value": null,
+  "direction": "down"
+ },
+ "admissible": false,
+ "gate_pass_rate": 0.1,
+ "gates": {
+  "fresh_24h": false,
+  "lint_clean": false,
+  "graph_true": false,
+  "listed_all": false,
+  "upstream_public": true,
+  "declared_all": false,
+  "links_alive": false,
+  "ci_green": false,
+  "pypi_current": false,
+  "site_current": false
+ },
+ "failed_gates": [
+  "ci_green",
+  "declared_all",
+  "fresh_24h",
+  "graph_true",
+  "links_alive",
+  "lint_clean",
+  "listed_all",
+  "pypi_current",
+  "site_current"
+ ],
+ "metrics": {
+  "missing_upstream": [],
+  "stale_hours": {
+   "robot_msgs": 0.0,
+   "robot_models": 0.0,
+   "robot_controllers": 0.0,
+   "robot_reach": 0.0,
+   "robot_collision": 0.0,
+   "robot_thermal_performance": 0.0,
+   "robot_trajectories": 0.0,
+   "robot_autonomy": 0.0,
+   "robot_metrics": 0.0,
+   "robot_activity": 0.0,
+   "robot_bt": null,
+   "robot_fleet": 0.0,
+   "robot_skills": 0.0,
+   "pidtuna": 0.0,
+   "traj_compare": 0.0,
+   "robot_msg_viz": 0.0,
+   "robot_dashboards": 0.0,
+   "robot_model_viz": 0.14277777777777778,
+   "sim2real": 0.0,
+   "robot_diagnostics": 0.0,
+   "like_keras": 0.0,
+   "robot_sdk_agent": 0.0,
+   "trajectory_tracking_agent": 0.0,
+   "data_recorder": 0.0,
+   "gripper-collision-tuner": 0.0,
+   "cad2robot": null
+  },
+  "max_stale_hours": null,
+  "stale_packages": 3,
+  "listed": 26,
+  "lint_failures": 0,
+  "lint_pass_rate": 1.0,
+  "graph_matches_rebuild": false,
+  "graph_differs_in": [
+   "boxes",
+   "packages",
+   "types",
+   "uses"
+  ],
+  "unlisted_repos": [
+   "dataclass_coverage",
+   "trajectory_comparison_viewer"
+  ],
+  "undeclared_packages": [
+   "cad2robot",
+   "data_recorder",
+   "gripper-collision-tuner",
+   "robot_bt",
+   "robot_fleet",
+   "robot_model_viz"
+  ],
+  "dead_links": [
+   "https://github.com/zacharyyamaoka/cad-exporter",
+   "https://github.com/zacharyyamaoka/like_keras/blob/main/docs/CONTRACT.md",
+   "https://github.com/zacharyyamaoka/like_keras_agent",
+   "https://github.com/zacharyyamaoka/like_keras_agent/blob/main/OBJECTIVES.md",
+   "https://github.com/zacharyyamaoka/lk_dora_rs_agent",
+   "https://github.com/zacharyyamaoka/lk_dora_rs_agent/blob/main/OBJECTIVES.md",
+   "https://github.com/zacharyyamaoka/robot_bt",
+   "https://github.com/zacharyyamaoka/robot_fleet",
+   "https://github.com/zacharyyamaoka/robot_metrics/blob/main/CHANGELOG.md",
+   "https://github.com/zacharyyamaoka/robot_model_viz",
+   "https://github.com/zacharyyamaoka/robot_sdk_agent/blob/main/OBJECTIVES.md",
+   "https://github.com/zacharyyamaoka/robot_sdk_agent/blob/main/PROGRESS.md",
+   "https://github.com/zacharyyamaoka/robot_sdk_cpp_agent",
+   "https://github.com/zacharyyamaoka/robot_sdk_cpp_agent/blob/main/docs/RULER.md",
+   "https://like-keras-agent.zacharyyamaoka.com/",
+   "https://lk-dora-rs-agent.zacharyyamaoka.com/",
+   "https://robotmsgs.com/types/behavior/BTState/",
+   "https://robotmsgs.com/types/compare/Dataset/",
+   "https://robotmsgs.com/types/compare/DatasetComparison/",
+   "https://robotmsgs.com/types/compare/Recording/",
+   "https://robotmsgs.com/types/compare/Run/",
+   "https://robotmsgs.com/types/compare/RunComparison/",
+   "https://robotmsgs.com/types/control/Above/",
+   "https://robotmsgs.com/types/control/Below/",
+   "https://robotmsgs.com/types/control/Command/",
+   "https://robotmsgs.com/types/control/Condition/",
+   "https://robotmsgs.com/types/control/Configure/",
+   "https://robotmsgs.com/types/control/Delay/",
+   "https://robotmsgs.com/types/control/Drift/",
+   "https://robotmsgs.com/types/control/EffortStall/",
+   "https://robotmsgs.com/types/control/Elapsed/",
+   "https://robotmsgs.com/types/control/FailWhen/",
+   "https://robotmsgs.com/types/control/FollowEnded/",
+   "https://robotmsgs.com/types/control/GripperCommand/",
+   "https://robotmsgs.com/types/control/GroundTruth/",
+   "https://robotmsgs.com/types/control/HwCommandSequence/",
+   "https://robotmsgs.com/types/control/HwStep/",
+   "https://robotmsgs.com/types/control/InCollision/",
+   "https://robotmsgs.com/types/control/JointCommand/",
+   "https://robotmsgs.com/types/control/JointCommandSequence/",
+   "https://robotmsgs.com/types/control/JointCommandStep/",
+   "https://robotmsgs.com/types/control/JointTable/",
+   "https://robotmsgs.com/types/control/Reached/",
+   "https://robotmsgs.com/types/control/Record/",
+   "https://robotmsgs.com/types/control/Servo/",
+   "https://robotmsgs.com/types/control/Settled/",
+   "https://robotmsgs.com/types/control/Stall/",
+   "https://robotmsgs.com/types/control/TrackingError/",
+   "https://robotmsgs.com/types/control/ZeroCrossing/",
+   "https://robotmsgs.com/types/data/Event/",
+   "https://robotmsgs.com/types/fiducial/FiducialArray/",
+   "https://robotmsgs.com/types/fiducial/FiducialBoard/",
+   "https://robotmsgs.com/types/fiducial/FiducialDetection/",
+   "https://robotmsgs.com/types/fiducial/FiducialMap/",
+   "https://robotmsgs.com/types/fiducial/FiducialMount/",
+   "https://robotmsgs.com/types/fiducial/FiducialPose/",
+   "https://robotmsgs.com/types/fiducial/FiducialTrack/",
+   "https://robotmsgs.com/types/fiducial/FiducialTrackArray/",
+   "https://robotmsgs.com/types/interaction/UserResponse/",
+   "https://robotmsgs.com/types/manipulation/AllowedCollisionMatrix/",
+   "https://robotmsgs.com/types/manipulation/CollisionElement/",
+   "https://robotmsgs.com/types/manipulation/CollisionScene/",
+   "https://robotmsgs.com/types/manipulation/GraspPose/",
+   "https://robotmsgs.com/types/manipulation/NamedPose/",
+   "https://robotmsgs.com/types/manipulation/Waypoint/",
+   "https://robotmsgs.com/types/manipulation/WaypointAction/",
+   "https://robotmsgs.com/types/robot/ObservedState/",
+   "https://robotmsgs.com/types/robot/RobotConfig/",
+   "https://robotmsgs.com/types/robot/RobotState/",
+   "https://robotmsgs.com/types/sensor/CameraSettings/",
+   "https://robotmsgs.com/types/sensor/Capture/",
+   "https://robotmsgs.com/types/std/DiagnosticRecord/",
+   "https://robotmsgs.com/types/std/LogRecord/",
+   "https://robotmsgs.com/types/std/Metrics/",
+   "https://robotmsgs.com/types/trajectory/ImageTrajectory/",
+   "https://robotmsgs.com/types/trajectory/ImageTrajectoryPoint/",
+   "https://robotmsgs.com/types/trajectory/ImuTrajectory/",
+   "https://robotmsgs.com/types/trajectory/ImuTrajectoryPoint/",
+   "https://robotmsgs.com/types/trajectory/JointLimitViolation/",
+   "https://robotmsgs.com/types/trajectory/ServoCommandTrajectory/",
+   "https://robotmsgs.com/types/trajectory/ServoCommandTrajectoryPoint/",
+   "https://robotmsgs.com/types/trajectory/ServoStateTrajectory/",
+   "https://robotmsgs.com/types/trajectory/ServoStateTrajectoryPoint/",
+   "https://robotmsgs.com/types/trajectory/WrenchTrajectory/",
+   "https://robotmsgs.com/types/trajectory/WrenchTrajectoryPoint/",
+   "https://robotmsgs.com/types/vision/Sighting/",
+   "https://zacharyyamaoka.github.io/robot_collision/"
+  ],
+  "links_checked": 210,
+  "ci_not_green": [
+   "cad2robot",
+   "data_recorder",
+   "gripper-collision-tuner",
+   "like_keras",
+   "pidtuna",
+   "robot_bt",
+   "robot_collision",
+   "robot_dashboards",
+   "robot_fleet",
+   "robot_model_viz",
+   "robot_models",
+   "robot_skills",
+   "traj_compare"
+  ],
+  "pypi_mismatch": [
+   "cad2robot",
+   "data_recorder",
+   "gripper-collision-tuner",
+   "like_keras",
+   "pidtuna",
+   "robot_activity",
+   "robot_autonomy",
+   "robot_bt",
+   "robot_collision",
+   "robot_controllers",
+   "robot_dashboards",
+   "robot_diagnostics",
+   "robot_fleet",
+   "robot_metrics",
+   "robot_model_viz",
+   "robot_models",
+   "robot_msg_viz",
+   "robot_msgs",
+   "robot_reach",
+   "robot_skills",
+   "robot_thermal_performance",
+   "robot_trajectories",
+   "sim2real",
+   "traj_compare"
+  ],
+  "site_serves_graph": true,
+  "site_sources_match_rebuild": false,
+  "site_page_matches_main": false
+ },
+ "tasks": [
+  {
+   "task": "robot_msgs",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_models",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": false,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_controllers",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_reach",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_collision",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": false,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_thermal_performance",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_trajectories",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_autonomy",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_metrics",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_activity",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_bt",
+   "kind": "package",
+   "objective": null,
+   "verdicts": {
+    "fresh_24h": false,
+    "declared": false,
+    "ci_green": false,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_fleet",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": false,
+    "ci_green": false,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_skills",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": false,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "pidtuna",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": false,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "traj_compare",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": false,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_msg_viz",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_dashboards",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": false,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_model_viz",
+   "kind": "package",
+   "objective": 0.14277777777777778,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": false,
+    "ci_green": false,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "sim2real",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_diagnostics",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": true,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "like_keras",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": true,
+    "ci_green": false,
+    "pypi_current": false,
+    "lint_pass": true
+   }
+  },
+  {
+   "task": "robot_sdk_agent",
+   "kind": "agent",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true
+   }
+  },
+  {
+   "task": "trajectory_tracking_agent",
+   "kind": "agent",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true
+   }
+  },
+  {
+   "task": "data_recorder",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": false,
+    "ci_green": false,
+    "pypi_current": false
+   }
+  },
+  {
+   "task": "gripper-collision-tuner",
+   "kind": "package",
+   "objective": 0.0,
+   "verdicts": {
+    "fresh_24h": true,
+    "declared": false,
+    "ci_green": false,
+    "pypi_current": false
+   }
+  },
+  {
+   "task": "cad2robot",
+   "kind": "package",
+   "objective": null,
+   "verdicts": {
+    "fresh_24h": false,
+    "declared": false,
+    "ci_green": false,
+    "pypi_current": false
+   }
+  }
+ ]
+}

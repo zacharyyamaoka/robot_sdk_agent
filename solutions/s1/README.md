@@ -2,7 +2,7 @@
 
 Parent: `s0` (the hourly full refresh, kept as the backstop). One change: **refresh when a member's main moves, found by
 a cheap check, instead of only on the hour**, plus the site saying how current it is. No new secret. The code lives where
-it runs, in robot_sdk (pinned in `meta.json`):
+it runs, in robot_sdk (pinned in [`meta.json`](meta.json)):
 
 - [`.github/workflows/detect-member-pushes.yml`](https://github.com/zacharyyamaoka/robot_sdk/blob/main/.github/workflows/detect-member-pushes.yml)
   + [`tools/refresh/freshness.py`](https://github.com/zacharyyamaoka/robot_sdk/blob/main/tools/refresh/freshness.py):

@@ -897,7 +897,7 @@
     "severity": "warn",
     "title": "Has the black-box agent files",
     "what": "README.md, OBJECTIVES.md, AGENTS.md, PROGRESS.md and status.json at the repo root.",
-    "why": "Every agent keeps the standard format (README's agents section; /home/bam/blackbox_agent): the outside view, the progress log and the status the directory shows are those files."
+    "why": "Every agent keeps the standard format (README's agents section; github.com/zacharyyamaoka/blackbox_agent): the outside view, the progress log and the status the directory shows are those files."
    }
   ],
   "packages": [
@@ -14377,7 +14377,7 @@
      "severity": "warn",
      "title": "Has the black-box agent files",
      "what": "README.md, OBJECTIVES.md, AGENTS.md, PROGRESS.md and status.json at the repo root.",
-     "why": "Every agent keeps the standard format (README's agents section; /home/bam/blackbox_agent): the outside view, the progress log and the status the directory shows are those files."
+     "why": "Every agent keeps the standard format (README's agents section; github.com/zacharyyamaoka/blackbox_agent): the outside view, the progress log and the status the directory shows are those files."
     }
    ],
    "packages": [

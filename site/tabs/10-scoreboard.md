@@ -12,6 +12,7 @@ Generated with PROGRESS.md by `python3 tools/rda.py progress` from `ledger.jsonl
 |---|---|---|---|---|
 | `none` | 2026-11-25T04:36:01+00:00 | 0.07 | 3/10 | ci_green, graph_true, links_alive, listed_all, pypi_current, site_current, upstream_public |
 | `s0` | 2026-12-01T03:20:38+00:00 | — | 1/10 | ci_green, declared_all, fresh_24h, graph_true, links_alive, lint_clean, listed_all, pypi_current, site_current |
+| `s1` | 2026-12-01T04:01:55+00:00 | — | 1/10 | ci_green, declared_all, fresh_24h, graph_true, links_alive, lint_clean, listed_all, pypi_current, site_current |
 
 ## Gate matrix (newest score of each)
 
@@ -19,6 +20,7 @@ Generated with PROGRESS.md by `python3 tools/rda.py progress` from `ledger.jsonl
 |---|---|---|---|---|---|---|---|---|---|---|
 | `none` | pass | pass | **fail** | **fail** | **fail** | pass | **fail** | **fail** | **fail** | **fail** |
 | `s0` | **fail** | **fail** | **fail** | **fail** | pass | **fail** | **fail** | **fail** | **fail** | **fail** |
+| `s1` | **fail** | **fail** | **fail** | **fail** | pass | **fail** | **fail** | **fail** | **fail** | **fail** |
 
 ## Last 10 ledger rows
 
@@ -30,3 +32,4 @@ Generated with PROGRESS.md by `python3 tools/rda.py progress` from `ledger.jsonl
 | 2026-11-25T04:39:27+00:00 | `s0` | live | 0.03 | 0 | 2 | 0 | 15 | 4 | 13 |
 | 2026-11-25T04:44:03+00:00 | `s0` | live | 0.00 | 0 | 2 | 0 | 15 | 4 | 13 |
 | 2026-12-01T03:20:38+00:00 | `s0` | live | — | 0 | 2 | 6 | 90 | 13 | 24 |
+| 2026-12-01T04:01:55+00:00 | `s1` | live | — | 0 | 2 | 6 | 87 | 13 | 24 |
