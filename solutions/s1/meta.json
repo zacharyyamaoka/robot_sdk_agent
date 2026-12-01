@@ -8,11 +8,15 @@
     "session": "e8984fde"
   },
   "created": "2026-11-30T20:30:00-07:00",
-  "tags": ["generation-1", "trigger", "no-secret"],
+  "tags": [
+    "generation-1",
+    "trigger",
+    "no-secret"
+  ],
   "directory": "live",
   "deployed": {
     "repo": "https://github.com/zacharyyamaoka/robot_sdk",
-    "commit": "bbab98a",
+    "commit": "04a2f5e",
     "files": [
       ".github/workflows/detect-member-pushes.yml",
       "tools/refresh/freshness.py",
@@ -23,7 +27,17 @@
       "docs/freshness.md",
       "proposals/site-2026-11-24/src/v10/freshness.jsx"
     ],
-    "publishes": "https://zacharyyamaoka.github.io/robot_sdk/data/freshness.json"
+    "publishes": "https://zacharyyamaoka.github.io/robot_sdk/data/freshness.json",
+    "history": [
+      {
+        "commit": "bbab98a",
+        "what": "10-minute cron detector, freshness.json, site markers, lint no longer red, push-hook ready"
+      },
+      {
+        "commit": "04a2f5e",
+        "what": "the detector becomes a self-chaining loop (2-min checks, re-dispatch after ~50 min): GitHub ran the hourly cron only every 6-15 h and the new */10 schedule never fired in 25 min"
+      }
+    ]
   },
   "evidence": {
     "runs": [
